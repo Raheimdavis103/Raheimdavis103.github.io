@@ -1,6 +1,6 @@
-# Your Name
-# Date
-# Assignment Name
+# Raheim Davis
+# 10/12/2025
+# P2LAB2
 
 # Dictionary of vehicles and their MPG
 vehicle_mpg = {
@@ -29,3 +29,4 @@ if vehicle in vehicle_mpg:
     print(f"\n{gallons_needed:.2f} gallon(s) of gas are needed to drive the {vehicle} {miles:.1f} miles.")
 else:
     print("\nSorry, that vehicle is not in our list.")
+
